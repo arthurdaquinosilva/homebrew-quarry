@@ -3,7 +3,6 @@
 class Quarry < Formula
   desc "Terminal UI for PostgreSQL, MySQL and SQLite that explains what it shows"
   homepage "https://github.com/arthurdaquinosilva/quarry"
-  version "0.6.0"
   license "MIT"
 
   on_macos do
