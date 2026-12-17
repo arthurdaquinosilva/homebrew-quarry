@@ -7,29 +7,29 @@ class Quarry < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.8.0/quarry-darwin-arm64"
-      sha256 "7f99a8347dc4365424af8e4b5676233732d20bd4811a22edf710d07591e83dee"
+      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.9.0/quarry-darwin-arm64"
+      sha256 "c2d452dd4f4b5bf1e9ee02720540712d977d00c25fac6e16c1fe0f0b94048133"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.8.0/quarry-darwin-amd64"
-      sha256 "bbf72e742c3e346307ecdce25a11f8fffcc1871a0f009b90bee44cd2ca3db0d6"
+      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.9.0/quarry-darwin-amd64"
+      sha256 "0ebaaecbda5bc4b28fa32690276bbc57703e2c636c350df5ab6ef51ee3e8f752"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.8.0/quarry-linux-arm64"
-      sha256 "5f860ff623b1902b60fb25da79eec1dc221c495de75a8093faef061f0041d33b"
+      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.9.0/quarry-linux-arm64"
+      sha256 "f0374cc0684fa5c2813fe0de7db756a0d4c7309835de8e459ccbf862232fa766"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.8.0/quarry-linux-amd64"
-      sha256 "26dfac27b1a17874ebcc8cf9f6f492ebd169f7530732322395b1e04bb0ef8243"
+      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.9.0/quarry-linux-amd64"
+      sha256 "a31db9416c5b0a1d65ec0cbcc897976ff3829960a7495b1dbde00e769b4890f3"
     end
   end
 
   resource "man" do
-    url "https://raw.githubusercontent.com/arthurdaquinosilva/quarry/v0.8.0/docs/quarry.1"
-    sha256 "be4140ebab0c9fe4d27d764267a610f1b3ff4938c08fdd99d4d816f64cb6b40f"
+    url "https://raw.githubusercontent.com/arthurdaquinosilva/quarry/v0.9.0/docs/quarry.1"
+    sha256 "2d7bccb51cff5f51921db503933e40c1dc39c8b0e33068d215a3d80a99f706dc"
   end
 
   def install
