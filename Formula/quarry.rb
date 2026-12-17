@@ -7,29 +7,29 @@ class Quarry < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.9.2/quarry-darwin-arm64"
-      sha256 "abe4f3d2fb897974d7418fee23d59a9f75359cc7fca3d92badd826532ef3193e"
+      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.10.0/quarry-darwin-arm64"
+      sha256 "e0a9216dee9008b9fca3540e1abace3cece7b4c5daca0c09872506438be73ec9"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.9.2/quarry-darwin-amd64"
-      sha256 "9845f9f9c2c44a655a44a89c524510910e01a61cdbc5a5d9ffaaddc03e70cf2e"
+      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.10.0/quarry-darwin-amd64"
+      sha256 "2cca1dcb7a8bfc0b68a3ea4986ddee070e1c6355779993b6ad213714952bd38e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.9.2/quarry-linux-arm64"
-      sha256 "7b0b1eb4fd7ad59615ba842be16cc09ad2a95f9e884ceb40c877c26309c28a75"
+      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.10.0/quarry-linux-arm64"
+      sha256 "392e900dbcdb1bf3d33321849a4b607a0caf2036dca224d3406697d8e7c76cd5"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.9.2/quarry-linux-amd64"
-      sha256 "6665498f04e8b7acfdf657e856514f0e440b448f13a76a4cd1225cb09e501250"
+      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.10.0/quarry-linux-amd64"
+      sha256 "82a9663881a6335179ae30dde9dac51c00f12141f73c7bf60b089a42afaee122"
     end
   end
 
   resource "man" do
-    url "https://raw.githubusercontent.com/arthurdaquinosilva/quarry/v0.9.2/docs/quarry.1"
-    sha256 "0dbe370fa3f6586e7f7e7a64c176fa2c034499908dc07261f528caa67ff7a928"
+    url "https://raw.githubusercontent.com/arthurdaquinosilva/quarry/v0.10.0/docs/quarry.1"
+    sha256 "a608412eb1e997094055d994c8cb3a32ed394f3beac49f0c73e6d1fd6b93ea7f"
   end
 
   def install
