@@ -7,29 +7,29 @@ class Quarry < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.10.1/quarry-darwin-arm64"
-      sha256 "4ed14ebda892089011781ad6041e124d73e9035efeb7803bc1265aac581fd191"
+      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.11.0/quarry-darwin-arm64"
+      sha256 "a59fa81752539236adacef89a6b804806c3aefb8956d851647fd718864219ea7"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.10.1/quarry-darwin-amd64"
-      sha256 "03f0582e0558a3bcc52fc6ea820905ae980f4f0bb89e7a2566e3377619665cb0"
+      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.11.0/quarry-darwin-amd64"
+      sha256 "09371ff98792b924fc80efe4bec5452f28ef8def02defec0e28b05f1b1fa924b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.10.1/quarry-linux-arm64"
-      sha256 "900b191915c9084d3f6f4093a8b3b586f20f3cc7cd09b468405c20606222d024"
+      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.11.0/quarry-linux-arm64"
+      sha256 "2a345ab89e72e4cb2dbdbde3746510caa71b9978232f168a7b0050d6fbaa7951"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.10.1/quarry-linux-amd64"
-      sha256 "2b309064bf59d86697294a7c7dd0f4aae0d29d0db620a15516a8be675a99d666"
+      url "https://github.com/arthurdaquinosilva/quarry/releases/download/v0.11.0/quarry-linux-amd64"
+      sha256 "6ffcbaaf039ecebdca09458bf7b75f28ddcb3221994a97fabeadc15749ad042f"
     end
   end
 
   resource "man" do
-    url "https://raw.githubusercontent.com/arthurdaquinosilva/quarry/v0.10.1/docs/quarry.1"
-    sha256 "582484af5a1fb83ae16166ae5fcb7ea257539d2fea05ada389e6ee0e1e4460f5"
+    url "https://raw.githubusercontent.com/arthurdaquinosilva/quarry/v0.11.0/docs/quarry.1"
+    sha256 "99454d7da9be9d4b24b5c8d0edd7a3a8df02eb75b6c00d39ae47bd996254d5b3"
   end
 
   def install
